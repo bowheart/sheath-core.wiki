@@ -20,4 +20,4 @@ You should use Sheath if you:
 
 - Are over 21 ;)
 
-[Let's get started.](Why-Modules?)
+[Let's get started.](Why-Modules%3F)

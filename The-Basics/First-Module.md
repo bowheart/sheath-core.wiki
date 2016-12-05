@@ -18,7 +18,7 @@ Simple as that. Let's break down what happened here:
 - Sheath called our function. This *defined* our module.
 - We exposed the string 'a dagger' as our module's *visage*. The visage is the public face of our module &ndash; it's what will get injected into dependents.
 
-I'm sure you've noticed that, although the modular code reads well, the first example reads better. Simpler is always better, right? It may be simpler in this example, but in the long run sheathing our dagger will be much simpler, not to mention cleaner and more flexible. Here's why:
+I'm sure you noticed that, although the modular code reads well, the first example reads better. Simpler is always better, right? It may be simpler in this example, but in the long run sheathing our dagger will be much simpler, not to mention cleaner and more flexible. Here's why:
 
 - It keeps the global namespace clean! The module definition function creates a mandatory closure around all modules. This keeps stuff off the global scope.
 
