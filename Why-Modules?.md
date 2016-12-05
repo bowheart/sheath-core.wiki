@@ -20,4 +20,6 @@ So why modules?
 
 - Modules offer ultimate flexibility. A module can be anything you want! Class hierarchies, MVC components, interfaces for third-party libraries, data-stores, utility functions, anything can be encapsulated in a module.
 
+- Modules are organized. A large application can turn into a big jumble of objects and helpers and config and your precious time really fast. Modules keep everything in its own place, yet globally accessible (but not global). This improves code readability, which reduces application development time.
+
 Alright, we love modules. Now [where does Sheath come in?](First-Module)
