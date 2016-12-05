@@ -44,4 +44,4 @@ sheath('dagger', function() {
 
 In the first example, it isn't straightforward at all which parts of the code are needed by the rest of our application. On the other hand, the modular code reads just about exactly the same as it did before. We know that we're defining a dagger, and that's all that matters. All the logic that determines what our dagger looks like is kept *private* -- hidden from the rest of the application. This detail-hiding becomes imperative in large applications.
 
-So now we know how to declare/define a module, including how to expose our module's visage via the definition function's `return` statement. Next stop: Let's look at dependency injection
+So now we know how to declare/define a module, including how to expose our module's visage via the definition function's `return` statement. Next let's look at [dependency injection.](Dependency-Injection)

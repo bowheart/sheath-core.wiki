@@ -19,3 +19,5 @@ So why modules?
 - Modules are building blocks. Breaking large tasks into small, clearly defined tasks allows for maximum flexibility. Modules love handling a small, clearly defined task. They also love working together.
 
 - Modules offer ultimate flexibility. A module can be anything you want! Class hierarchies, MVC components, interfaces for third-party libraries, data-stores, utility functions, anything can be encapsulated in a module.
+
+Alright, we love modules. Now [where does Sheath come in?](First-Module)
