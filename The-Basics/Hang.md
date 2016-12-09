@@ -1,4 +1,4 @@
-So we have this awesome dependency-injection system. Now what happens if the module I list as a dependency is never defined?
+So we have this awesome dependency-injection system. Now what happens if the module we list as a dependency is never defined?
 
 Enter hang.
 
