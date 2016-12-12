@@ -1,5 +1,17 @@
 Sheath provides utilities for easily creating common types of modules.
 
+### sheath.const()
+
+A getter/setter for universal constants &ndash; immutable values that the entire application should have access to. These can be set outside a module definition function and used anywhere, in all phases of Sheath's life cycle.
+
+Example:
+
+```javascript
+sheath.const('version', '1.0.0')
+
+sheath.const('version') // <- '1.0.0'
+```
+
 ### sheath.model()
 
 Facilitates creation of raw JavaScript "classes" with inheritance. See the [method api](Method-API) for full documentation and examples. [[Prototypes are clean by default]]
@@ -13,7 +25,7 @@ var Warrior = sheath.model({
 	}
 })
 
-var Ninja = sheath.model(Warrior, {
+var Ninja = sheath.model(Warrior, { // the parent constructor is the optional first parameter of sheath.model()
 	init: function() {
 		console.log('I am ' + this)
 	}
@@ -31,17 +43,19 @@ Set the default parent model. Can only be set in the Config Phase. When this is 
 Example:
 
 ```javascript
-var ModelBase = sheath.model({
+sheath.baseModel({
 	toString: function() {
 		return 'I am a custom model'
 	}
 })
 
-sheath.baseModel(ModelBase)
-
-var Marine = sheath.model({
-	init: function() {}
+var Marine = sheath.model({ // no need to pass the default parent
+	init: function() {
+		console.log(this + ': a Marine')
+	}
 })
+
+new Marine() // <- logs to the console: 'I am a custom model: a Marine'
 ```
 
 ### sheath.object()
@@ -55,7 +69,7 @@ var weapon = sheath.object({
 	damage: 10
 })
 
-var scimitar = sheath.object(weapon, {
+var scimitar = sheath.object(weapon, { // the parent object is the optional first parameter of sheath.object()
 	speed: 22
 })
 
@@ -75,7 +89,7 @@ sheath.baseObject({
 	}
 })
 
-var katar = sheath.object({ // no need to pass the parent to sheath.object()
+var katar = sheath.object({ // no need to pass the default parent
 	info: function() {
 		return this + ': a katar'
 	}
