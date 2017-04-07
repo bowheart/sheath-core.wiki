@@ -2,7 +2,7 @@ Best practices are a touchy subject. These are really all up to you to decide. B
 
 #### Structure is important
 
-Sheath has utilities for inspecting your dependency graph. Use them! Find a system that works. I like having an 'app' and a 'core' module or set of modules in every application. Core contains basic functionality used by the rest of the application. App takes the application-specific modules and uses them to kick-start the application. This gives a module graph with this basic form:
+Sheath has utilities for inspecting your dependency graph. Use them! Find a system that works. Every application will have an 'app' and a 'core' module or set of modules. This is just how dependency injection works; there must be a module that is required by no other modules, and a module that requires no other modules. Otherwise you'll have a circular dependency. Core requires no other modules &ndash; it contains basic functionality used by the rest of the application. App is required by no other modules &ndash; it takes the application-specific modules and uses them to kick-start the application. This gives a module graph with this basic form:
 
 ```
      O app
@@ -22,7 +22,7 @@ Yes, technically if a module exposes an object (including an array or a function
 
 #### Lazy-load sparingly
 
-Lazy-loading is an awesome tool to have ready access to. As such, it can be very easy to abuse. Don't lazy-load scripts that you'll need right away. Use it to load functionality that the user won't use right away, or to load extra features that the user specifically requests.
+Lazy-loading is an awesome tool to have ready access to. As such, it can be very easy to abuse. Don't lazy-load scripts that you'll need up-front. Use it to load functionality that the user won't need right away, or to load extra features that the user specifically requests.
 
 #### Naming conventions
 

@@ -13,15 +13,15 @@ When devMode is on, Sheath tries to be as helpful as possible with detecting and
 - Lazy-loading is disabled and Sheath detects undeclared dependencies at the end of the Sync Phase.
 - A circular dependency is detected. Sheath will give you a nice little diagram detailing the circle.
 
-If you know much about dependency graphs, you know that circular dependency detection is at least an O(n) algorithm. Sheath has a few of those, but it never runs them more than once. To be useful, this must run every time a new module is declared. You can see why this is not recommended for production code.
+> Tip: Don't use devMode in production. If you know much about dependency graphs, you know that circular dependency detection is at least an O(n) algorithm. Sheath has a few of those, but it tries never to run them more than once. To be useful, this must run every time a new module is declared. You can see why this is not recommended for production code.
 
 Additionally, Sheath provides the following methods for debugging:
 
-> Note: since these are not automated, they are available outside of devMode.
+> Note: Since these are not automated, they are available outside of devMode.
 
 ### sheath.dependents()
 
-Returns a map of modules -> dependents.
+Returns a map of modules -> dependents. When you declare a module, you basically declare a module -> dependecies mapping. This just gives you the reverse.
 
 Example output:
 

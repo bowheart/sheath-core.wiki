@@ -12,8 +12,6 @@ You should use Sheath if you:
 
 - Like clean, simple, uniform code organization and improved code readability.
 
-- Use MVC frameworks such as Backbone, React, and Mithril.
-
 - Know what a module is.
 
 - Don't know what a module is.
